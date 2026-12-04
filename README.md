@@ -1,7 +1,10 @@
 # MediBuddy Insurance Capstone
 
-**Author:** [Balogun Abdulateef Ayina]
+**Author:** Balogun Abdulateef Ayina
+
 **Date:** 3rd December 2026
+
+
 Analysis of MediBuddy health insurance policy data to find what drives the amount spent per policy, plus a machine learning model that predicts it.
 
 **Result:** a tuned Gradient Boosting model explains about 88% of the variation in charges on unseen policies (R² ≈ 0.88, MAE ≈ ₹2,470).
