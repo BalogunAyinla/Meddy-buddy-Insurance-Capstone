@@ -29,9 +29,6 @@ Explore the Python code, data analysis, and implementation of the MeddiBuddy pro
 [📓 View MeddiBuddy Jupyter Notebook](https://drive.google.com/file/d/1EmL3k5GUbou5zuR2GAc68NpnT9FBhubH/view?usp=sharing)
 
 
-Your README will now give reviewers access to both your project demonstration and notebook.
-
-You're building a good project portfolio!
 ## Business questions and findings
 
 | # | Question | Finding |
