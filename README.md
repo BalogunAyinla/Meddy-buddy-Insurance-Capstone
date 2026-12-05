@@ -1,9 +1,15 @@
 # MediBuddy Insurance Capstone
 
-**Author:** Balogun Abdulateef Ayina
+**Author:** Balogun Abdulateef Ayinla
 
 **Date:** 3rd December 2026
 
+
+## MeddiBuddy Project Demonstration
+
+Watch the video demonstration of my MeddiBuddy project below.
+
+[▶ Watch MeddiBuddy Project Demo](https://drive.google.com/file/d/1Ae7svgHlKmOtKMq2oYNgYjb8nQBwnHgM/view?usp=sharing)
 
 Analysis of MediBuddy health insurance policy data to find what drives the amount spent per policy, plus a machine learning model that predicts it.
 
@@ -17,7 +23,17 @@ Two Excel files, merged on `Policy no.` (1,338 policies, no missing values or du
 |---|---|
 | Price data | Policy no., age, sex, bmi, charges in INR |
 | Personal details | Policy no., children, smoker, region |
+###  Python Jupyter Notebook
+Explore the Python code, data analysis, and implementation of the MeddiBuddy project.
 
+[📓 View MeddiBuddy Jupyter Notebook](https://drive.google.com/file/d/1EmL3k5GUbou5zuR2GAc68NpnT9FBhubH/view?usp=sharing)
+
+Before you commit
+Check that both Google Drive files have sharing permission set to Anyone with the link → Viewer.
+
+Your README will now give reviewers access to both your project demonstration and notebook.
+
+You're building a good project portfolio!
 ## Business questions and findings
 
 | # | Question | Finding |
