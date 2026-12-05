@@ -28,8 +28,6 @@ Explore the Python code, data analysis, and implementation of the MeddiBuddy pro
 
 [📓 View MeddiBuddy Jupyter Notebook](https://drive.google.com/file/d/1EmL3k5GUbou5zuR2GAc68NpnT9FBhubH/view?usp=sharing)
 
-Before you commit
-Check that both Google Drive files have sharing permission set to Anyone with the link → Viewer.
 
 Your README will now give reviewers access to both your project demonstration and notebook.
 
